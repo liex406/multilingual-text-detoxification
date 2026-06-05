@@ -1,0 +1,17 @@
+# Model checkpoints (too large for GitHub)
+outputs/xlmr_toxicity_classifier/
+outputs/mbart_detox/
+outputs/*.jsonl
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data (loaded from HuggingFace)
+data/
+*.parquet

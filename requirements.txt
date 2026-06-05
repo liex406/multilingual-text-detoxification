@@ -1,0 +1,9 @@
+transformers==4.40.0
+datasets
+evaluate
+scikit-learn
+sentencepiece
+sacrebleu
+accelerate
+sentence-transformers
+torch>=2.0.0
