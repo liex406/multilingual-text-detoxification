@@ -1,0 +1,28 @@
+{
+  "config": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "input_files": [
+      "/root/autodl-tmp/data/test50.jsonl",
+      "/root/autodl-tmp/data/test300.jsonl"
+    ],
+    "total_records": 350
+  },
+  "explainability_metrics": {
+    "json_parse_rate": 0.9485714285714286,
+    "schema_valid_rate": 0.7857142857142857,
+    "mean_retries": 0.38285714285714284,
+    "span_exact_all_match_rate": 0.5885714285714285,
+    "span_fuzzy_all_match_rate": 0.5942857142857143,
+    "span_any_exact_rate": 0.6171428571428571,
+    "span_exact_all_count": 206,
+    "span_any_exact_count": 216,
+    "risk_consistency_rate": 0.7571428571428571,
+    "calibration_accuracy": 0.5685714285714286,
+    "certainty_distribution": {
+      "high": 0.24571428571428572,
+      "medium": 0.7171428571428572,
+      "low": 0.03142857142857143
+    },
+    "rule_override_rate": 0.045714285714285714
+  }
+}
